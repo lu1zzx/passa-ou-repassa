@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="adminPage">
+
+<div class="header">
+
+<span class="adminLabel">
+
+👤 Admin
+
+</span>
+
+</div>
+
+<div class="container">
+
+<input
+id="questionInput"
+placeholder="Digite a pergunta">
+
+<br>
+
+<button id="showQuestion">
+🎙️ Exibir Pergunta
+</button>
+
+<button id="nextRound">
+➡️ Próxima Rodada
+</button>
+
+<button id="captureTeams">
+📌 Registrar Equipes
+</button>
+
+
+<div class="mainLayout">
+
+<div class="leftPanel">
+
+<!-- Pergunta -->
+<!-- Primeiro clique -->
+<!-- Botões Correto e Errado -->
+
+</div>
+
+<div class="rightPanel">
+
+<!-- Cards das equipes -->
+
+</div>
+
+</div>
+
+<h2>🎮 Status da Partida</h2>
+
+<div class="teams">
+
+<div class="teamCard">
+
+<h2 id="scoreA">
+Equipe 1: 0
+</h2>
+
+<p id="teamAStatus">
+🔴 Desconectada
+</p>
+
+<button id="releaseTeamA">
+🔓 Liberar Equipe 1
+</button>
+
+</div>
+
+<div class="teamCard">
+
+<h2 id="scoreB">
+Equipe 2: 0
+</h2>
+
+<p id="teamBStatus">
+🔴 Desconectada
+</p>
+
+<button id="releaseTeamB">
+🔓 Liberar Equipe 2
+</button>
+
+</div>
+
+</div>
+
+<h2>Na vez</h2>
+
+<h1 id="winner">
+Nenhum
+</h1>
+
+<p id="panelStatus">
+Aguardando...
+</p>
+
+<button id="correctBtn">
+✅ Correto
+</button>
+
+<button id="wrongBtn">
+❌ Errado
+</button>
+
+<details>
+
+<summary>
+
+⚙️ Ajuste Manual do Placar
+
+</summary>
+
+<br>
+
+<button id="plusA">
+
++1
+
+</button>
+
+<button id="minusA">
+
+-1
+
+</button>
+
+<br><br>
+
+<button id="plusB">
+
++1
+
+</button>
+
+<button id="minusB">
+
+-1
+
+</button>
+
+</details>
+
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+
+</html>

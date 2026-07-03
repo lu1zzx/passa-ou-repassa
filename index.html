@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passa ou Repassa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="container playerPage">
+
+    <h1>🎤 Passa ou Repassa</h1>
+
+    <p id="connectedTeam"></p>
+
+    <button id="changeTeam">
+      Trocar Equipe
+    </button>
+
+    <input
+      id="teamName"
+      type="text"
+      placeholder="Digite o nome da equipe">
+
+    <!-- ÚNICO botão de entrar (corrigido) -->
+    <button class="btn-enter" id="enterBtn">
+      Entrar
+    </button>
+
+    <hr>
+
+    <h2 id="question">
+      Aguardando pergunta...
+    </h2>
+    
+<div class="buzzArea">
+
+    <div id="timer">
+        5
+    </div>
+
+    <button id="buzzBtn">
+        ⚡ BATER
+    </button>
+
+    <div id="winner"></div>
+
+</div>
+
+    <p id="status"></p>
+
+  </div>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/equipe.js"></script>
+
+</body>
+
+</html>

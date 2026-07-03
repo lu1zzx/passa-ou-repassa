@@ -1,0 +1,368 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container {
+  width: 95%;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===========================
+   TÍTULOS
+=========================== */
+
+h1 {
+  font-size: 50px;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+input {
+  width: 300px;
+  padding: 12px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+button {
+  padding: 14px 22px;
+  font-size: 18px;
+  border-radius: 10px;
+  margin: 6px;
+  border: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+/* Botão Bater */
+
+#buzzBtn {
+
+width: 320px;
+
+height: 140px;
+
+background-image: url("../img/button.png");
+
+background-size: contain;
+
+background-repeat: no-repeat;
+
+background-position: center;
+
+background-color: transparent;
+
+border: none;
+
+outline: none;
+
+cursor: pointer;
+
+color: transparent; /* esconde o texto ⚡ BATER */
+
+transition: transform 0.1s;
+
+}
+
+#buzzBtn:hover {
+
+transform: scale(1.03);
+
+}
+
+#buzzBtn:active {
+
+transform: scale(0.96);
+
+}
+
+/* Botão Entrar */
+
+.btn-enter {
+  background: #00c853;
+  color: white;
+  font-weight: bold;
+  padding: 14px 26px;
+}
+
+/* Efeito ao apertar espaço */
+
+.btn-clicked {
+  transform: scale(.95);
+  transition: .1s;
+}
+
+/* ===========================
+   PERGUNTA
+=========================== */
+
+#question {
+  background: #222;
+  padding: 25px;
+  border-radius: 15px;
+  min-height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===========================
+   TIMER
+=========================== */
+
+#timer {
+    font-size: 70px;
+    font-weight: bold;
+    color: white;
+
+    min-width: 70px;
+    text-align: center;
+
+    text-shadow: 0 0 15px rgba(255,255,255,.5);
+}
+
+/* ===========================
+   TIMES
+=========================== */
+
+.teams {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.teamCard {
+  background: #222;
+  width: 340px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 12px rgba(255,255,255,.08);
+  transition: .2s;
+}
+
+.teamCard:hover {
+  transform: translateY(-3px);
+}
+
+.team-name {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.team-score {
+  font-size: 64px;
+  font-weight: bold;
+  color: #FFD700;
+  text-shadow: 0 0 8px rgba(255,215,0,.5);
+}
+
+/* ===========================
+   LAYOUT ADMIN
+=========================== */
+
+.mainLayout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.leftPanel,
+.rightPanel {
+  flex: 1;
+}
+
+#panelStatus {
+  margin-bottom: 20px;
+  opacity: .8;
+}
+
+/* ===========================
+   EQUIPE CONECTADA
+=========================== */
+
+.teamLabel {
+  font-size: 22px;
+  color: #cfcfcf;
+  margin-bottom: 10px;
+}
+
+.teamConnected {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  line-height: 1.3;
+}
+
+/* =====================================================
+   TELA DO PARTICIPANTE
+===================================================== */
+
+.playerPage .buzzArea {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.playerPage #winner {
+  margin: 0;
+  text-align: left;
+}
+
+.playerPage .winnerLabel {
+  font-size: 16px;
+  color: white;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
+
+.playerPage .winnerTeam {
+  font-size: 30px;
+  font-weight: bold;
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255,215,0,.45);
+}
+
+/* =====================================================
+   TELA DO ADMIN
+===================================================== */
+
+.adminPage {
+  display: block;
+  min-height: 100vh;
+}
+
+.adminPage .container {
+  max-width: 1400px;
+  margin: 20px auto;
+}
+
+.adminPage #winner {
+  margin: 10px 0;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  color: #FFD700;
+  text-shadow: 0 0 6px rgba(255,215,0,.25);
+}
+
+/* =====================================================
+   TELA DO ADMIN
+===================================================== */
+
+.adminPage {
+  display: block;
+  min-height: 100vh;
+}
+
+.adminPage .container {
+  max-width: 1400px;
+  margin: 20px auto;
+}
+
+.adminLabel {
+  font-size: 20px;
+  font-weight: bold;
+  color: #9c9c9c;
+  letter-spacing: 1px;
+
+  text-shadow:
+    0 0 2px #000,
+    0 0 6px #000,
+    0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+.adminPage #winner {
+  margin: 10px 0;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  color: #FFD700;
+  text-shadow: 0 0 6px rgba(255,215,0,.25);
+}
+
+/* Cabeçalho do Admin */
+
+.header {
+  width: 100%;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.adminLabel {
+  display: inline-block;
+  font-size: 22px;
+  font-weight: bold;
+  color: #9c9c9c;
+  letter-spacing: 1px;
+
+  text-shadow:
+    0 0 3px rgba(255, 255, 255, 0.35),
+    0 0 8px rgba(255, 255, 255, 0.15);
+}
+
+/* ==========================
+   Brilho do botão liberado
+========================== */
+
+@keyframes glow {
+
+  0% {
+    filter: drop-shadow(0 0 5px rgba(255,255,255,.5));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 20px rgba(255,255,255,1));
+  }
+
+  100% {
+    filter: drop-shadow(0 0 5px rgba(255,255,255,.5));
+  }
+
+}
+
+#buzzBtn.enabled {
+  animation: glow 1s infinite;
+}
+
